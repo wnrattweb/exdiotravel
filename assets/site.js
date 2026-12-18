@@ -28,7 +28,7 @@
  $('.dialog-close').addEventListener('click',()=>dialog.close());
  dialog.addEventListener('click',e=>{const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();});
  dialog.addEventListener('close',()=>{document.body.classList.remove('locked');if(opener)opener.focus({preventScroll:true});});
- $('.privacy-button').addEventListener('click',()=>{const note=$('#privacy-note');note.hidden=!note.hidden;$('.privacy-button').setAttribute('aria-expanded',String(!note.hidden));});
+ $('.site-info-button').addEventListener('click',()=>{const note=$('#privacy-note');note.hidden=!note.hidden;$('.site-info-button').setAttribute('aria-expanded',String(!note.hidden));});
  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.remove('waiting');observer.unobserve(entry.target);}}),{threshold:.05,rootMargin:'0px 0px -15px 0px'});$$('.reveal').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight)el.classList.add('waiting');observer.observe(el);});const sections=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;$$('.desktop-nav a').forEach(a=>{if(a.hash==='#'+entry.target.id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}),{rootMargin:'-15% 0px -65% 0px'});$$('main section[id]').forEach(el=>sections.observe(el));}
  $('#year').textContent=new Date().getFullYear();
 })();

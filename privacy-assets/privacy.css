@@ -1,0 +1,55 @@
+.privacy-banner,.privacy-dialog,.privacy-placeholder,.privacy-document,.privacy-links,.privacy-note{box-sizing:border-box}
+.privacy-banner,.privacy-dialog{font:400 15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#202827;background:#fff;text-align:left;letter-spacing:normal;text-transform:none}
+.privacy-banner{position:fixed;z-index:2147483000;inset:auto 16px 16px;max-width:1120px;margin:0 auto;padding:20px 24px;border:1px solid #9aa7a2;border-radius:12px;box-shadow:0 8px 36px #0003;display:flex;gap:24px;align-items:center}
+.privacy-banner[hidden],.privacy-placeholder[hidden],iframe[data-privacy-src][hidden],img[data-privacy-src][hidden]{display:none!important}
+.privacy-banner h2,.privacy-dialog h2{font:600 19px/1.3 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal;text-transform:none;color:inherit;margin:0 0 8px}
+.privacy-banner p,.privacy-dialog p{font:inherit;color:inherit;margin:0 0 10px}
+.privacy-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch;flex-shrink:0}
+.privacy-actions .privacy-button{flex:1 1 110px}
+.privacy-button{appearance:none;display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;padding:10px 15px;margin:0;border:1px solid #52645d;border-radius:6px;background:#f4f7f5;color:#172c23;box-shadow:none;font:600 14px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal;text-transform:none;text-decoration:none;text-align:center;cursor:pointer;white-space:normal}
+.privacy-button:hover{background:#e5ece8;color:#172c23;border-color:#172c23}
+.privacy-button:focus-visible,.privacy-dialog input:focus-visible,.privacy-policy-link:focus-visible,.privacy-links a:focus-visible{outline:3px solid #1868c2;outline-offset:3px}
+.privacy-policy-link{display:inline-block;color:#174e38!important;font:inherit;text-decoration:underline!important;text-underline-offset:3px}
+.privacy-dialog{width:calc(100% - 32px);max-width:600px;max-height:calc(100% - 48px);max-height:calc(100dvh - 48px);margin:auto;padding:24px;border:1px solid #9aa7a2;border-radius:12px;box-shadow:0 18px 60px #0005;overflow:auto;overscroll-behavior:contain;z-index:2147483001}
+.privacy-dialog::backdrop{background:#11201999}
+.privacy-heading{display:flex;gap:16px;align-items:flex-start;justify-content:space-between;margin-bottom:12px}
+.privacy-heading h2{margin:8px 0 0}
+.privacy-heading .privacy-button{flex:0 0 auto}
+.privacy-category{padding:16px 0;border-top:1px solid #dce3df}
+.privacy-category label{display:flex;gap:10px;align-items:center;font:inherit;color:inherit;text-transform:none;letter-spacing:normal;cursor:pointer;margin:0 0 6px}
+.privacy-category input[type=checkbox]{appearance:auto;position:static;display:inline-block;opacity:1;visibility:visible;pointer-events:auto;flex:0 0 auto;width:20px;height:20px;margin:0;accent-color:#174e38}
+.privacy-category p{margin:5px 0 0}
+.privacy-dialog .privacy-actions{margin:8px 0 18px}
+.privacy-placeholder{padding:28px 20px;border:1px solid #c4cec8;border-radius:8px;background:#f4f7f5;color:#202827;text-align:center;font:400 15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.privacy-placeholder p{margin:0 0 14px;font:inherit;color:inherit}
+.privacy-placeholder a{color:#174e38;text-decoration:underline}
+.privacy-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;width:100%;padding:16px 12px;font-size:13px;line-height:1.6}
+.privacy-links a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.privacy-note{grid-column:1/-1;margin:12px 0;font-size:13px;line-height:1.6}
+.privacy-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.privacy-document{max-width:900px;margin:0 auto;padding:40px 24px 64px;font:400 16px/1.75 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#202827;background:#fff;text-align:left;letter-spacing:normal;text-transform:none;overflow-wrap:anywhere}
+.privacy-document h1{font:600 clamp(26px,5vw,38px)/1.2 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:inherit;letter-spacing:normal;text-transform:none;margin:20px 0 24px}
+.privacy-document h2{font:600 21px/1.35 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:inherit;letter-spacing:normal;text-transform:none;margin:32px 0 12px}
+.privacy-document p,.privacy-document li{font:inherit;color:inherit}
+.privacy-document a{color:#174e38;text-decoration:underline;text-underline-offset:3px}
+.privacy-document ul{padding-left:24px;list-style:disc}
+.privacy-document table{width:100%;border-collapse:collapse;font:inherit}
+.privacy-document th,.privacy-document td{padding:10px;border:1px solid #c4cec8;text-align:left;vertical-align:top}
+@media(max-width:760px){.privacy-banner{inset:auto 10px 10px;padding:16px;display:block;max-height:70vh;max-height:70dvh;overflow:auto}.privacy-banner .privacy-actions{margin-top:14px;gap:8px}.privacy-actions .privacy-button{padding:10px;min-width:0;flex-basis:90px}.privacy-dialog{padding:20px}.privacy-document{padding:24px 18px 48px}}
+@media(prefers-reduced-motion:reduce){.privacy-banner,.privacy-dialog,.privacy-button{scroll-behavior:auto;transition:none;animation:none}}
+
+.contact-privacy { margin-block: .5rem 1.5rem; font-size: .9rem; }
+.contact-privacy a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+@media (max-width: 800px) {
+  body:has(.mobile-contact) .privacy-banner { bottom: calc(70px + env(safe-area-inset-bottom)); }
+}
+
+.privacy-document-nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.privacy-document-footer { color: #202827; }
+.privacy-table { overflow-x: auto; margin-block: 16px; }
+.privacy-table code { overflow-wrap: anywhere; }
+.privacy-document :is(h2, section)[id] { scroll-margin-top: 20px; }
+@media (max-width: 480px) {
+  .privacy-document table { font-size: .81rem; line-height: 1.45; }
+  .privacy-document th, .privacy-document td { padding: 6px; overflow-wrap: anywhere; }
+}
