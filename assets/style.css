@@ -25,3 +25,9 @@
 @media(max-width:360px){:root{--gutter:22px}.hero h1{font-size:39px}.hero-copy{padding-inline:20px}.hero-topline{left:20px;font-size:6.5px}.hero{height:710px}.header{padding-inline:20px}.header-actions{gap:6px}.hero-seal{bottom:115px}.hero-bottom>div{width:205px}.contact-main{font-size:25px}.contact .email{font-size:23px}.hotel-image,.hotel-card:nth-child(-n+2) .hotel-image{height:275px}.about h2{font-size:31px}.section-heading h2{font-size:34px}.filter{padding-inline:8px}.hotel-meta h3{font-size:23px}.dialog-photos img{height:155px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .reveal.waiting{opacity:1;transform:none}.motion-toggle{display:none}}
 @media print{.header,.hero-seal,.motion-toggle,.marquee,.mobile-contact,.filters,.hotel-open,.hotel-dialog,.footer-word{display:none!important}.hero{height:auto;min-height:500px}.hero-copy{padding:40px}.hero-bottom{display:none}.hero h1{font-size:55px}.reveal{opacity:1!important;transform:none!important}.family,.contact{background:white;color:black}.family-description,.owner p,.contact .eyebrow,.contact address{color:#333}.family-copy{padding:30px}.section-space{padding-block:40px}.hotel-image{height:180px!important}}
+
+.destination-link {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
